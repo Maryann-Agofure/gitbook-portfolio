@@ -1,0 +1,11 @@
+$schema: https://api.gitbook.com/gitbook-docs.yaml
+site:
+  title: Maryann A.
+  structure:
+    - type: space
+      key: space-1
+      title: Technical writing portfolio
+      path: technical-writing-portfolio
+      default: true
+      content:
+        directory: ./technical-writing-portfolio
